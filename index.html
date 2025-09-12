@@ -1,78 +1,291 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sendig — Frontpage</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="container inner">
-      <div class="site-brand">Sendig</div>
-      <nav class="primary-nav" aria-label="Primary">
-        <a href="#features">Features</a>
-        <a href="#how">How it works</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#about">About</a>
-        <a class="primary-cta" href="#cta">Get started</a>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sendig — Modern Sending Platform</title>
+    <meta name="description" content="Send parcels smarter. A modern logistics and shipping platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="Sendig home">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-text">Sendig</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <div class="header-cta">
+          <a class="btn btn-ghost" href="#login">Sign in</a>
+          <a class="btn btn-primary" href="#get-started">Get started</a>
+        </div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav id="mobile-nav" class="mobile-nav" hidden>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li class="divider"></li>
+          <li><a class="btn btn-ghost full" href="#login">Sign in</a></li>
+          <li><a class="btn btn-primary full" href="#get-started">Get started</a></li>
+        </ul>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
-    <section class="section hero-section">
-      <div class="container hero">
-        <div class="hero-copy">
-          <h1>Smarter logistics for modern commerce</h1>
-          <p>Plan, track, and optimize your shipments with real‑time insights and automated workflows. Reduce costs and deliver faster.</p>
-          <div class="cta-row">
-            <a class="button primary" href="#cta">Start free trial</a>
-            <a class="button secondary" href="#demo">View demo</a>
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Shipping, simplified</p>
+            <h1>Send parcels faster with transparent pricing and real‑time tracking</h1>
+            <p class="lead">All your couriers in one place. Compare, book, and track deliveries with delightful customer experiences.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary btn-lg" href="#get-started">Start free</a>
+              <a class="btn btn-ghost btn-lg" href="#demo">Book a demo</a>
+            </div>
+            <ul class="hero-points">
+              <li>No credit card required</li>
+              <li>Free 14‑day trial</li>
+              <li>Cancel anytime</li>
+            </ul>
           </div>
-          <p class="subtext">No credit card required</p>
+          <div class="hero-media">
+            <div class="mockup">
+              <div class="mockup-header">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup-body">
+                <div class="stat">
+                  <span class="stat-label">On-time delivery</span>
+                  <span class="stat-value">98.7%</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-label">Avg. savings</span>
+                  <span class="stat-value">22%</span>
+                </div>
+                <div class="chart"></div>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="hero-visual">
-          <img src="Desktop - Frontpage@1x.png" alt="Product overview mockup">
+      </section>
+
+      <section class="brands" aria-label="Trusted by brands">
+        <div class="container">
+          <ul class="brand-row">
+            <li>Acme</li>
+            <li>Globex</li>
+            <li>Umbrella</li>
+            <li>Initech</li>
+            <li>Stark</li>
+            <li>Wayne</li>
+          </ul>
         </div>
+      </section>
+
+      <section id="features" class="feature-grid">
+        <div class="container">
+          <header class="section-head">
+            <h2>Everything you need to ship at scale</h2>
+            <p>Powerful tools that streamline fulfillment from checkout to delivery.</p>
+          </header>
+          <div class="grid">
+            <article class="card">
+              <div class="icon">📦</div>
+              <h3>Smart rate shopping</h3>
+              <p>Automatically choose the best carrier by speed and price.</p>
+              <a href="#" class="link">Learn more</a>
+            </article>
+            <article class="card">
+              <div class="icon">🛰️</div>
+              <h3>Live tracking</h3>
+              <p>Delight customers with real‑time status and proactive alerts.</p>
+              <a href="#" class="link">Learn more</a>
+            </article>
+            <article class="card">
+              <div class="icon">🔄</div>
+              <h3>One‑click returns</h3>
+              <p>Self‑serve returns with instant labels and drop‑off options.</p>
+              <a href="#" class="link">Learn more</a>
+            </article>
+            <article class="card">
+              <div class="icon">🧠</div>
+              <h3>Predictive ETAs</h3>
+              <p>AI‑assisted delivery estimates tuned to your routes.</p>
+              <a href="#" class="link">Learn more</a>
+            </article>
+            <article class="card">
+              <div class="icon">⚙️</div>
+              <h3>Integrations</h3>
+              <p>Connect Shopify, WooCommerce, and custom stores in minutes.</p>
+              <a href="#" class="link">Learn more</a>
+            </article>
+            <article class="card">
+              <div class="icon">🛡️</div>
+              <h3>Insurance</h3>
+              <p>Protect every shipment with flexible coverage options.</p>
+              <a href="#" class="link">Learn more</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="steps">
+        <div class="container">
+          <header class="section-head">
+            <h2>From checkout to doorstep</h2>
+            <p>Three simple steps to ship like a pro.</p>
+          </header>
+          <ol class="step-list">
+            <li>
+              <h3>Connect your store</h3>
+              <p>Import orders automatically from your ecommerce platform.</p>
+            </li>
+            <li>
+              <h3>Choose the best rate</h3>
+              <p>Compare carriers and print labels in seconds.</p>
+            </li>
+            <li>
+              <h3>Track and delight</h3>
+              <p>Keep customers in the loop with branded tracking pages.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing">
+        <div class="container">
+          <header class="section-head">
+            <h2>Simple pricing</h2>
+            <p>Start free. Upgrade when you grow.</p>
+          </header>
+          <div class="pricing-grid">
+            <article class="price-card">
+              <h3>Starter</h3>
+              <p class="price"><span>$</span>0</p>
+              <ul class="features">
+                <li>100 shipments / month</li>
+                <li>Live tracking</li>
+                <li>Email support</li>
+              </ul>
+              <a class="btn btn-primary full" href="#get-started">Choose Starter</a>
+            </article>
+            <article class="price-card featured">
+              <h3>Growth</h3>
+              <p class="price"><span>$</span>49</p>
+              <ul class="features">
+                <li>2,000 shipments / month</li>
+                <li>Returns portal</li>
+                <li>Priority support</li>
+              </ul>
+              <a class="btn btn-primary full" href="#get-started">Choose Growth</a>
+            </article>
+            <article class="price-card">
+              <h3>Scale</h3>
+              <p class="price"><span>$</span>149</p>
+              <ul class="features">
+                <li>Unlimited shipments</li>
+                <li>Custom integrations</li>
+                <li>Dedicated manager</li>
+              </ul>
+              <a class="btn btn-ghost full" href="#contact">Contact sales</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="faq">
+        <div class="container">
+          <header class="section-head">
+            <h2>Frequently asked questions</h2>
+            <p>Answers to common questions about Sendig.</p>
+          </header>
+          <details>
+            <summary>Which carriers are supported?</summary>
+            <p>We support major regional and international carriers with global coverage.</p>
+          </details>
+          <details>
+            <summary>Can I use my own negotiated rates?</summary>
+            <p>Yes, connect your accounts to use your own rates alongside ours.</p>
+          </details>
+          <details>
+            <summary>Do you offer volume discounts?</summary>
+            <p>Volume and annual discounts are available—contact sales for details.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="brand-col">
+          <a class="brand" href="#">
+            <span class="brand-mark" aria-hidden="true">S</span>
+            <span class="brand-text">Sendig</span>
+          </a>
+          <p class="fine">© <span id="year"></span> Sendig Inc. All rights reserved.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><a href="#careers">Careers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#privacy">Privacy</a></li>
+              <li><a href="#terms">Terms</a></li>
+              <li><a href="#security">Security</a></li>
+            </ul>
+          </div>
+        </nav>
       </div>
-    </section>
+    </footer>
 
-    <section id="features" class="section">
-      <div class="container">
-        <div class="section-intro">
-          <h2>Everything you need to ship with confidence</h2>
-          <p class="intro-text">Powerful tools to manage inventory, carriers, and fulfillment—designed for teams of any size.</p>
-        </div>
-        <div class="features">
-          <article class="feature">
-            <h3>Real‑time tracking</h3>
-            <p>Live shipment status, ETAs, and alerts across all carriers.</p>
-          </article>
-          <article class="feature">
-            <h3>Smart routing</h3>
-            <p>Automatically pick the best carrier based on price and speed.</p>
-          </article>
-          <article class="feature">
-            <h3>Analytics</h3>
-            <p>Identify bottlenecks and reduce spend with actionable insights.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
+    <script>
+      const y = document.getElementById('year');
+      if (y) { y.textContent = new Date().getFullYear(); }
+      const toggle = document.querySelector('.nav-toggle');
+      const mobile = document.getElementById('mobile-nav');
+      if (toggle && mobile) {
+        toggle.addEventListener('click', () => {
+          const expanded = toggle.getAttribute('aria-expanded') === 'true';
+          toggle.setAttribute('aria-expanded', String(!expanded));
+          if (expanded) {
+            mobile.hidden = true;
+          } else {
+            mobile.hidden = false;
+          }
+        });
+      }
+    </script>
+  </body>
+  </html>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year"></span> Sendig. All rights reserved.</p>
-    </div>
-  </footer>
 
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-</script>
-</body>
-</html>
