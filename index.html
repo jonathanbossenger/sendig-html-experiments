@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sendig — Frontpage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container inner">
+      <div class="site-brand">Sendig</div>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a class="primary-cta" href="#cta">Get started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero-section">
+      <div class="container hero">
+        <div class="hero-copy">
+          <h1>Smarter logistics for modern commerce</h1>
+          <p>Plan, track, and optimize your shipments with real‑time insights and automated workflows. Reduce costs and deliver faster.</p>
+          <div class="cta-row">
+            <a class="button primary" href="#cta">Start free trial</a>
+            <a class="button secondary" href="#demo">View demo</a>
+          </div>
+          <p class="subtext">No credit card required</p>
+        </div>
+        <div class="hero-visual">
+          <img src="Desktop - Frontpage@1x.png" alt="Product overview mockup">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Everything you need to ship with confidence</h2>
+          <p class="intro-text">Powerful tools to manage inventory, carriers, and fulfillment—designed for teams of any size.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <h3>Real‑time tracking</h3>
+            <p>Live shipment status, ETAs, and alerts across all carriers.</p>
+          </article>
+          <article class="feature">
+            <h3>Smart routing</h3>
+            <p>Automatically pick the best carrier based on price and speed.</p>
+          </article>
+          <article class="feature">
+            <h3>Analytics</h3>
+            <p>Identify bottlenecks and reduce spend with actionable insights.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sendig. All rights reserved.</p>
+    </div>
+  </footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
