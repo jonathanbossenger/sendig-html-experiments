@@ -101,30 +101,28 @@ body {
     font-size: 12px;
 }
 
-.search-container {
-    position: absolute;
-    top: 60px;
-    right: 47px;
+.search-item {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
 .search-icon {
-    width: 18px;
-    height: 18px;
-    background-color: #302e26;
-    transform: rotate(75deg);
+    width: 17.678px;
+    height: 17.678px;
+    border: 3px solid #302e26;
+    border-radius: 50%;
     position: relative;
+    background: transparent;
 }
 
 .search-icon::after {
     content: '';
     position: absolute;
-    bottom: -5px;
-    right: -2px;
-    width: 4px;
-    height: 14px;
+    bottom: -7px;
+    right: -4px;
+    width: 4.419px;
+    height: 13.258px;
     background-color: #302e26;
     transform: rotate(30deg);
 }
@@ -782,8 +780,7 @@ body {
         gap: 20px;
     }
     
-    .search-container {
-        position: static;
+    .search-item {
         margin-top: 20px;
     }
     
